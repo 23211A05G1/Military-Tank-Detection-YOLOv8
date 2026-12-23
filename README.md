@@ -1,62 +1,74 @@
 # Military Tank Detection Using YOLOv8
 
 ## Project Overview
-An academic group project focused on detecting and classifying military vehicles in images using YOLOv8, deep learning, and computer vision. The project aims to simplify image analysis through automated object detection.
 
-## Objectives
-- Automate military vehicle identification in images.
-- Identify multiple vehicle categories.
-- Visualize detected objects using bounding boxes.
-- Evaluate object detection performance.
+A collaborative research project exploring military
+vehicle recognition in satellite imagery using YOLOv8,
+Deep Learning and Computer Vision.
+
+## Research Paper Presentation
+
+- **Title:** YOLOv8-based Detection System for Military Vehicle Recognition in Satellite Imagery
+- **Conference:** ICIRCA 2025
+- **Status:** Presented
 
 ## Technologies Used
+
 - Python
 - YOLOv8
 - Ultralytics
 - OpenCV
 - Deep Learning
+- Computer Vision
 - Google Colab
-
-## Project Features
-- Image dataset preprocessing
-- Pascal VOC to YOLO annotation conversion
-- Multi-class object detection
-- Bounding box visualization
-- Model training and evaluation
 
 ## Model Evaluation
 
-The model was evaluated on a test dataset containing 37 images and 50 object instances across three vehicle categories.
+The original notebook records test evaluation results
+on 37 images containing 50 object instances.
 
-| Metric | Initial Model | Latest Model |
+| Metric | Earlier Report | Latest Notebook |
 |---|---:|---:|
 | Precision | 66.5% | 85.4% |
 | Recall | 65.8% | 93.6% |
 | mAP@0.5 | 66.5% | 95.2% |
 | mAP@0.5:0.95 | 42.2% | 70.4% |
 
-The initial results are documented in the project report, while the latest results are recorded in the original notebook's saved test evaluation outputs. These historical results have not been independently reproduced.
+These results are recorded in the original project
+documentation and saved notebook outputs. They have
+not been independently reproduced.
 
 ## Open in Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/23211A05G1/Military-Tank-Detection-YOLOv8/blob/main/Military_tank_Detection.ipynb)
 
-The notebook contains the original code and saved execution outputs. Re-execution requires the original dataset and model files.
+## Project Documentation
 
-## Project Status
-Academic minor project. Original evaluation results are documented. Dataset and trained model availability are currently being verified.
+[View Project Report](Military_Tank_Detection_Project_Report.pdf)
 
 ## Project Team
 
-This project was collaboratively developed as an academic minor project by a team of three students from the Department of Computer Science and Engineering, B V Raju Institute of Technology (BVRIT).
+A collaborative research project by three students
+from the Department of Computer Science and Engineering,
+B V Raju Institute of Technology (BVRIT).
 
-### Team Members
 - Lakkaram Rajasri
 - Harshitha Kodurupaka
-- Okthulapalli Deekshitha Reddy
+- Kathulapalli Deekshitha Reddy
+
+## Project Status
+
+- Original notebook available
+- Historical evaluation results available
+- Research paper presented at ICIRCA 2025
+- Dataset and trained model recovery pending
+- Current execution not yet verified
 
 ## Acknowledgements
 
-This project represents the collective efforts of all three team members in exploring deep learning, computer vision, and object detection using YOLOv8.
+This project represents the collective research
+efforts of all three team members.
 
-This repository is forked from the original group project repository maintained by Harshitha Kodurupaka to preserve the original project history and acknowledge the team's contributions.
+This repository is forked from the original project
+repository maintained by Harshitha Kodurupaka,
+preserving the original project history and attribution.
