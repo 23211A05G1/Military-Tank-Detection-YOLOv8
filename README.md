@@ -26,14 +26,22 @@ An academic group project focused on detecting and classifying military vehicles
 
 ## Model Evaluation
 
-The original project documentation reports the following results:
+The model was evaluated on a test dataset containing 37 images and 50 object instances across three vehicle categories.
 
-| Metric | Result |
-|---|---:|
-| Precision | 66.5% |
-| Recall | 65.8% |
-| mAP@0.5 | 66.5% |
-| mAP@0.5:0.95 | 42.2% |
+| Metric | Initial Model | Latest Model |
+|---|---:|---:|
+| Precision | 66.5% | 85.4% |
+| Recall | 65.8% | 93.6% |
+| mAP@0.5 | 66.5% | 95.2% |
+| mAP@0.5:0.95 | 42.2% | 70.4% |
+
+The initial results are documented in the project report, while the latest results are recorded in the original notebook's saved test evaluation outputs. These historical results have not been independently reproduced.
+
+## Open in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/23211A05G1/Military-Tank-Detection-YOLOv8/blob/main/Military_tank_Detection.ipynb)
+
+The notebook contains the original code and saved execution outputs. Re-execution requires the original dataset and model files.
 
 ## Project Status
 Academic minor project. Original evaluation results are documented. Dataset and trained model availability are currently being verified.
